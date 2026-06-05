@@ -1,0 +1,6 @@
+1800.2-2017-1.0/
+verilator/
+obj_dir/
+env.sh
+*.sh
+*.f
